@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday Nanon 🎂</title>
+  <meta name="description" content="A fan-made birthday surprise for Nanon Korapat Kirdpan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bunting" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <span class="brand">Little Universe</span>
+    <span class="tagline">A fan-made birthday surprise</span>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="kicker">Today, the universe celebrates</p>
+        <h1>Happy Birthday, <em>Nanon!</em></h1>
+        <p class="lead">
+          A little corner of the internet filled with warm wishes for
+          <strong>Nanon Korapat Kirdpan</strong>.
+        </p>
+        <button class="btn" id="open-surprise" type="button">Open your surprise 🎁</button>
+        <p class="note">Made by a fan, with lots of appreciation ♡</p>
+      </div>
+
+      <figure class="polaroid polaroid--hero" data-photo>
+        <div class="polaroid__frame">
+          <img src="images/nanon-hero.jpg" alt="Nanon, portrait">
+          <span class="polaroid__empty">Your photo here</span>
+        </div>
+        <figcaption>Photo credit to the original owner</figcaption>
+        <span class="sticker" aria-hidden="true">🎈</span>
+      </figure>
+    </section>
+
+    <!-- Wish -->
+    <section class="wish reveal" id="wish">
+      <article class="card">
+        <p class="script">For someone who brings so much light…</p>
+        <h2>May your next chapter be <em>beautifully yours.</em></h2>
+        <p>
+          May you find happiness in the little things, courage in every new
+          beginning, and countless reasons to smile. Thank you for sharing your
+          talent and bright energy with the world. Keep creating, growing, and
+          shining in your own way.
+        </p>
+        <p class="sign">With warm wishes, <em>from a fan ♡</em></p>
+      </article>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery reveal">
+      <h2>A star in <em>every frame.</em></h2>
+      <p class="section-intro">Add your favourite Nanon photos to these frames.</p>
+
+      <div class="gallery__grid">
+        <figure class="polaroid polaroid--tilt-left" data-photo>
+          <div class="polaroid__frame">
+            <img src="images/nanon-1.jpg" alt="Nanon, favourite photo">
+            <span class="polaroid__empty">Your favourite photo</span>
+          </div>
+          <figcaption>Photo credit to the original owner</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--tilt-right" data-photo>
+          <div class="polaroid__frame">
+            <img src="images/nanon-2.jpg" alt="Nanon, a moment you love">
+            <span class="polaroid__empty">A moment you love</span>
+          </div>
+          <figcaption>Photo credit to the original owner</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--tilt-left" data-photo>
+          <div class="polaroid__frame">
+            <img src="images/nanon-3.jpg" alt="Nanon, another happy memory">
+            <span class="polaroid__empty">Another happy memory</span>
+          </div>
+          <figcaption>Photo credit to the original owner</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Cake -->
+    <section class="cake-section reveal">
+      <h2>A birthday cake, <em>just for you.</em></h2>
+      <p class="section-intro">Tap the cake to blow out the candle and make a wish.</p>
+
+      <button class="cake" id="cake" type="button" aria-label="Blow out the candle and make a wish" aria-pressed="false">
+        <span class="cake__flame"></span>
+        <span class="cake__candle"></span>
+        <span class="cake__icing"></span>
+        <span class="cake__body"></span>
+        <span class="cake__plate"></span>
+      </button>
+
+      <p class="wish-message" id="wish-message" aria-live="polite">May every wish find its way to you. ✨</p>
+    </section>
+
+    <!-- Ending -->
+    <section class="ending reveal">
+      <p class="ending__stars" aria-hidden="true">✦ ✧ ✦</p>
+      <h2>The world is brighter with <em>your light in it.</em></h2>
+      <p class="lead">
+        Wishing you a year filled with meaningful moments, exciting
+        opportunities, good health, and genuine happiness.
+      </p>
+      <p class="ending__title">Happy Birthday, Nanon ♡</p>
+      <button class="btn btn--ghost" id="replay" type="button">↻ Replay the surprise</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">Unofficial fan-made birthday page, made with appreciation ✦</footer>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
